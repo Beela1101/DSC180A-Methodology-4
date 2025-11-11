@@ -16,5 +16,6 @@ I want to study **dense-reward RL for multi-run GUI tasks** using real app/web s
 
 **3. What is a potential change you’d make to the approach taken in your current Quarter 1 Project?**  
 I would narrow the scope and define **crisper success criteria** earlier. Specifically: (a) lock in 5–10 representative tasks with unambiguous end conditions; (b) predefine metrics; (c) write the proposal like a mini-experiment plan—baselines, ablations, risk, and mitigation.
+
 **4. What other techniques would you be interested in using in your project?**  
 Docker + conda for stable envs; Hydra for configs; simple CI for eval scripts.  
